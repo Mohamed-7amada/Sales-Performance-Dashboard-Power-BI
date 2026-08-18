@@ -28,21 +28,13 @@ The dashboard transforms raw sales and customer data into meaningful visual insi
 ## 🛠️ Tools & Technologies
 
 - Microsoft Power BI
-- Data Analysis
-- Data Visualization
-- Business Intelligence
-- Interactive Dashboard Design
 
 ## 💡 Business Value
 
 This dashboard provides a clear overview of sales and customer performance, helping stakeholders identify trends, compare performance, understand customer segments, and make data-driven business decisions.
 
-## 📂 Project Files
+## Project Dashboard
 
-- `Sales Performance Dashboard.pbix` – Power BI dashboard file
-- `README.md` – Project documentation
+---
+<img width="1536" height="942" alt="1000385959" src="https://github.com/user-attachments/assets/886c29bd-f85a-4bd6-94c2-c257f406e342" />
 
-## 👨‍💻 Author
-
-**Mohamed Hamada**  
-Data Analyst | Power BI | SQL | Excel
